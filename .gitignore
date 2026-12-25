@@ -1,0 +1,42 @@
+# Local build outputs and IDE state
+/build/
+/dist/
+/nbproject/private/
+/.idea/
+/.vscode/
+*.class
+*.log
+
+# Local credentials and data
+/config/*
+!/config/database.example.properties
+/data/
+.env
+.env.*
+*.properties.local
+*.dat
+*.bak
+*.tmp
+*.lock
+*.pem
+*.key
+*.p12
+*.jks
+*.sql.gz
+*.dump
+*.sql
+!/sql/create-database.sql
+!/sql/queries.sql
+!/src/dacn/data/schema.sql
+
+# Reports, exported data and private working files
+/deliverables/
+/tools/uml/
+/docs/CODE_REVIEW_*.md
+*.docx
+*.pdf
+*.csv
+*.xlsx
+*.mp4
+*.zip
+*.bundle
